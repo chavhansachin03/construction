@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home &amp; residential painting</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="frontend/css/style.css">
+</head>
+<body>
+<header id="nav">
+  <a class="brand" href="#home"><img id="logo" src="img/logo.svg" alt=""><span data-name><h3>NEW SOMNATH</h3><p>painting construction</p></span></a>
+  <button id="menu" aria-expanded="false">Menu</button>
+  <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section id="home" class="hero">
+  <img src="img/hero.jpg" data-try="img/hero.jpg" alt="Freshly painted living room">
+  <video data-src="videos/hero.mp4" muted loop autoplay playsinline></video>
+  <div class="hero-text">
+    <h1>Colour that makes a house feel like yours</h1>
+    <p>Interior, exterior and waterproofing work for homes and residential buildings, using Asian Paints products.</p>
+    <a class="btn" data-order="a free site visit">Book a free site visit</a>
+  </div>
+</section>
+<!--
+<section id="services">
+  <div class="head"><h2>Pricing</h2>
+    <div><button class="arrow" data-dir="-1" aria-label="Previous">‹</button> <button class="arrow" data-dir="1" aria-label="Next">›</button></div></div>
+  <div id="cards" tabindex="0"></div>
+  <p class="note">Starting prices. The final quote depends on a site visit, surface condition and the paint you choose.</p>
+</section>
+-->
+
+<section id="services">
+ <section class="slider-section">
+        <h2>Our Services</h2>
+
+        <div class="slider">
+            <div class="slider-track">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500" alt="House">
+                    <h3>Home Painting</h3>
+                    <p>Professional home painting services.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500" alt="Building">
+                    <h3>Building Painting</h3>
+                    <p>High-quality exterior painting.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=500" alt="Interior">
+                    <h3>Interior Design</h3>
+                    <p>Beautiful interior finishing.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=500" alt="Modern House">
+                    <h3>Wall Decoration</h3>
+                    <p>Creative wall decoration solutions.</p>
+                </div>
+
+                <!-- Duplicate cards for infinite scrolling -->
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500" alt="House">
+                    <h3>Home Painting</h3>
+                    <p>Professional home painting services.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56c0c?w=500" alt="Building">
+                    <h3>Building Painting</h3>
+                    <p>High-quality exterior painting.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=500" alt="Interior">
+                    <h3>Interior Design</h3>
+                    <p>Beautiful interior finishing.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=500" alt="Modern House">
+                    <h3>Wall Decoration</h3>
+                    <p>Creative wall decoration solutions.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+  </section>
+
+<section id="about" class="split">
+  <img src="img/about.jpg" alt="Our painting team at work">
+  <div><h2>About us</h2>
+    <p><span data-name></span> paints flats, bungalows and housing societies. We protect your furniture and floors, prepare walls properly and clean up before we leave.</p>
+    <ol><li>Site visit and measurement</li><li>Shade selection and written quote</li><li>Surface repair, putty and primer</li><li>Painting, final check and clean-up</li></ol>
+  </div>
+</section>
+
+<section id="contact" class="split">
+  <div><h2>Contact us</h2>
+    <p>Send your requirement and we will reply on WhatsApp.</p>
+    <p>Phone: <a id="phone"></a><br>Email: <a id="email"></a><br><span id="address"></span></p></div>
+  <form id="form">
+    <label>Your name<input name="n" required></label>
+    <label>Area or locality<input name="a" required></label>
+    <label>What do you need?<textarea name="m" rows="4" required></textarea></label>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+</section>
+
+<footer>© <span id="year"></span> <span data-name></span></footer>
+
+<a id="wa" data-order="an enquiry" aria-label="Message us on WhatsApp" title="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8c-1 3 3 8 7 7l1-2-2.500-1-1 1c-1.500-.5-2.500-1.500-3-3l1-1-1-2.500z" fill="#fff" stroke="none"/></svg>
+</a>
+<script src="frontend/js/config.js"></script>
+<script src="frontend/js/main.js"></script>
+</body>
+</html>
